@@ -1,0 +1,96 @@
+\documentclass[9pt,a4paper]{article}
+
+\usepackage[left=0.4in,right=0.4in,top=0.35in,bottom=0.35in]{geometry}
+\usepackage[hidelinks]{hyperref}
+\usepackage{titlesec}
+\usepackage{enumitem}
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{1pt}
+\titleformat{\section}{\normalsize\bfseries}{}{0em}{}[\titlerule]
+\titlespacing*{\section}{0pt}{3pt}{2pt}
+\setlist[itemize]{leftmargin=*,itemsep=0pt,topsep=0pt,parsep=0pt}
+
+\begin{document}
+
+\begin{center}
+{\Huge\bfseries PRASANNA S}\\
++91 9003466814 $\mid$
+\href{mailto:prasannas230306@gmail.com}{prasannas230306@gmail.com}\\
+LinkedIn:
+\href{https://www.linkedin.com/in/prasanna-s-64961228b/}{prasanna-s-64961228b}
+$\mid$
+GitHub:
+\href{https://github.com/prasannas-23}{prasannas-23}
+\end{center}
+
+\section*{SUMMARY}
+Final-year Biomedical Engineering student with expertise in healthcare technology, IoT, and full-stack development. National-level hackathon participant, NCC C-Certificate holder, and passionate about building innovative web and medical technology solutions.
+
+\vspace{8pt}
+
+\section*{TECHNICAL SKILLS}
+\textbf{Programming:} C, Java\\
+\textbf{Web Technologies:} HTML, CSS\\
+\textbf{IoT \& Embedded Tech:} Autonomous Systems, Path-Tracking\\
+\textbf{Core Skills:} Signal Analysis, Medical Imaging
+\vspace{8pt}
+
+\section*{EXPERIENCE}
+\textbf{Biomedical Intern | KV's Biomedical, Chennai}\hfill APRIL 2025 -- MAY 2025
+
+\begin{itemize}
+\item Gained hands-on experience in medical equipment maintenance and hospital-grade technology workflows.
+\item Understanding the lifecycle of clinical diagnostic tools.
+\end{itemize}
+\vspace{8pt}
+
+\section*{PROJECTS}
+\textbf{Neonatal Continuous Monitoring System using Wearable IoT (Currently Working)}\hfill JULY 2026
+\begin{itemize}
+\item A 24/7 vital monitoring system utilizing gentle, non-invasive sensors and smart alarm algorithms to detect physiological changes and ensure immediate clinical intervention for high-risk infants in the NICU.
+\end{itemize}
+\vspace{8pt}
+\textbf{Internship Evaluation App}\hfill MAY 2026
+\begin{itemize}
+\item Developed a full-stack web application designed to streamline internal student evaluations, track project milestones, and automate final performance reporting.
+\end{itemize}
+\vspace{8pt}
+\textbf{Luminalens (Smartphone-Integrated Ophthalmoscope), SIC 26}\hfill FEB 2026
+\begin{itemize}
+\item Developed a portable diagnostic device to image the posterior segment of the eye using 2D lens integrated with smartphone camera.
+\end{itemize}
+\vspace{8pt}
+\textbf{Brain-Computer Interface (BCI) System}\hfill NOV 2025
+\begin{itemize}
+\item Engineered a system for neural signal analysis to bridge human cognition with external hardware.
+\end{itemize}
+\vspace{8pt}
+\section*{PAPER PRESENTATION}
+\textbf{EMG-Based Smart Physiotherapy Rehab System, IMSTEM 2026}\hfill MAR 2026
+
+Presented an EMG platform designed for real-time muscle activation tracking and biofeedback to optimize physiotherapy recovery in International Conference IMSTEM 2026, hosted by St. Joseph's College, Chennai.
+\vspace{8pt}
+\section*{EDUCATION}
+\textbf{B.E. in Biomedical Engineering}\hfill 2023--2027\\
+Bannari Amman Institute of Technology\\
+CGPA: 7.56/10.0
+
+\textbf{Higher Secondary (Class XII)}\hfill 2021--2023\\
+T.N.S.S Gandhi Vidhyalaya Matric Hr. Sec. School\\
+Score: 91\% (Biology Excellence: 99/100)
+\vspace{8pt}
+\section*{CERTIFICATION}
+1. Biomedical Internship, KVs Biomedical\\
+2. B \& C Certificate, NCC\\
+3. Bio-Hackathan 2025
+\vspace{8pt}
+\section*{BEYOND ACADEMICS}
+Languages: English, Tamil\\
+Activities: NCC Cadet, Volley Ball Player
+\vspace{8pt}
+\section*{VOLUNTEERING \& AWARDS}
+1. SIH'25 Volunteer | BIT -- Cultivated interpersonal skills by coordinating with students at a national event.\\
+2. Limca Book of Records | KPR \& MCET -- Participated in two mass seed ball rolling \& dispersal events.
+
+\end{document}
