@@ -1,69 +1,202 @@
-# MY-RESUME
-# Prasanna S
+# 👋 Hi, I'm Prasanna S
 
-**Software Engineer | Developer**  
-📍 Location | 📧 email@example.com | 💼 [LinkedIn](https://linkedin.com/in/yourprofile) | 🌐 [Portfolio](https://yourportfolio.com)
+### Software Engineer | Biomedical Engineer | Healthcare AI & IoT Developer
 
----
+📍 Tirupur, Tamil Nadu, India  
+📧 prasannas230306@gmail.com  
+📱 +91 9003466814  
 
-## 🌟 Professional Summary
-
-A passionate and results-driven Software Engineer with expertise in building scalable web applications, writing clean code, and solving complex problems. Adept at working across the full stack and collaborating in fast-paced environments.
-
----
-
-## 🛠 Tech Stack & Tools
-
-- **Languages:** JavaScript, TypeScript, Python, C++, HTML5, CSS3
-- **Frameworks/Libraries:** React, Node.js, Express, Next.js, Tailwind CSS
-- **Databases:** PostgreSQL, MongoDB, MySQL
-- **Tools & Platforms:** Git, GitHub, Docker, AWS, Linux, VS Code
+- 💼 LinkedIn: https://linkedin.com/in/prasanna-s-64961228b
+- 💻 GitHub: https://github.com/prasannas-23
 
 ---
 
-## 💼 Work Experience
+# 👨‍💻 About Me
 
-### **Software Engineer** | *Company Name*
-*Month Year – Present | Location*
-- Developed and maintained responsive web applications, increasing user engagement by **X%**.
-- Architected RESTful APIs and integrated third-party services to improve system efficiency.
-- Collaborated with cross-functional teams using Agile/Scrum methodologies.
+Final-year Biomedical Engineering student passionate about Software Development, Healthcare Technology, Artificial Intelligence, IoT, and Full-Stack Development.
 
-### **Junior Developer / Intern** | *Company Name*
-*Month Year – Month Year | Location*
-- Assisted in building front-end components using React and styled-components.
-- Optimized database queries to improve API response times by **X%**.
+I enjoy solving real-world healthcare problems by combining software engineering with biomedical innovation. My interests include web development, embedded systems, AI-assisted healthcare, medical devices, and cloud-based applications.
 
----
-
-## 🚀 Key Projects
-
-### **[Project Name 1](https://github.com/yourusername/project1)**
-- **Tech Stack:** React, Node.js, MongoDB
-- **Overview:** Built a full-stack web application designed to solve [specific problem].
-- **Key Features:** User authentication, real-time updates, responsive dashboard.
-
-### **[Project Name 2](https://github.com/yourusername/project2)**
-- **Tech Stack:** Python, FastAPI, PostgreSQL
-- **Overview:** Developed an automated API service to streamline data processing workflows.
+- 🎓 B.E Biomedical Engineering (2023–2027)
+- 🏫 Bannari Amman Institute of Technology
+- ⭐ CGPA: 7.56/10
+- 🏅 NCC C Certificate Holder
+- 🏆 National-Level Hackathon Participant
 
 ---
 
-## 🎓 Education
+# 🛠 Technical Skills
 
-**Bachelor of Technology / Science in Computer Science**  
-*University / College Name* | *Graduation Year*
+## Programming Languages
+- Java
+- C
+
+## Web Technologies
+- HTML
+- CSS
+
+## Full Stack Development
+- Frontend Development
+- Backend Development
+- REST API Basics
+
+## IoT & Embedded Systems
+- ESP32
+- Arduino UNO
+- TM4C123GXL
+- Wearable Healthcare Devices
+
+## Biomedical Engineering
+- Medical Imaging
+- Signal Analysis
+- Biomedical Instrumentation
+
+## Tools
+- Git
+- GitHub
+- VS Code
+- Canva
+- Figma
 
 ---
 
-## 📜 Certifications
+# 🚀 Projects
 
-- **Certification Name** – Issuing Organization (*Year*)
-- **Certification Name** – Issuing Organization (*Year*)
+## 🩺 Neonatal Continuous Monitoring System (Current)
+
+**Technologies:** IoT • Embedded Systems • Healthcare
+
+A wearable IoT-based neonatal monitoring system designed for continuous monitoring of heart rate, oxygen saturation, temperature, and respiratory parameters inside NICUs.
+
+**Highlights**
+- Real-time monitoring
+- Smart alert system
+- Non-invasive wearable sensors
+- Early detection of critical conditions
 
 ---
 
-## 📫 Connect With Me
+## 🌐 Internship Evaluation Web Application
 
-- **LinkedIn:** [Prasanna S](https://linkedin.com/in/yourprofile)
-- **Email:** email@example.com
+**Technologies:** HTML • CSS • JavaScript • MongoDB
+
+Developed a centralized web application that simplifies internship evaluation, tracks student progress, manages mentors, and automates performance reporting.
+
+**Features**
+
+- Student Dashboard
+- Mentor Dashboard
+- Admin Panel
+- Project Tracking
+- Automated Evaluation
+
+---
+
+## 👁 LuminaLens – Smartphone Integrated Ophthalmoscope
+
+Portable ophthalmic imaging device that converts a smartphone into a low-cost retinal imaging system for eye disease screening.
+
+**Highlights**
+
+- Smartphone-based imaging
+- Portable design
+- Low-cost healthcare solution
+
+---
+
+## 🧠 NeuroComm – Brain Computer Interface System
+
+Brain-Computer Interface (BCI) communication system for paralyzed individuals capable of translating neural signals into communication commands, with potential applications in emergency response and tactical operations.
+
+**Highlights**
+
+- EEG Signal Processing
+- Brain Signal Classification
+- Assistive Communication
+- Healthcare Innovation
+
+---
+
+# 💼 Internship
+
+## Biomedical Intern
+**KVs Biomedical, Chennai**
+
+**April 2025 – May 2025**
+
+- Learned medical equipment servicing
+- Worked with hospital diagnostic devices
+- Understood preventive maintenance workflows
+- Exposure to clinical engineering practices
+
+---
+
+# 📄 Research Presentation
+
+## EMG-Based Smart Physiotherapy Rehabilitation System
+
+Presented at **IMSTEM 2026 International Conference**
+
+Designed an EMG-based rehabilitation platform for monitoring muscle activation and providing real-time biofeedback to improve physiotherapy outcomes.
+
+---
+
+# 🏆 Certifications
+
+- Biomedical Internship – KVs Biomedical
+- NCC B Certificate
+- NCC C Certificate
+- Bio-Hackathon 2025
+
+---
+
+# 🏅 Achievements
+
+- National-Level Hackathon Participant
+- SIH'25 Volunteer
+- Limca Book of Records Participant
+- NCC Air Wing Cadet
+
+---
+
+# 🌱 Beyond Academics
+
+- NCC Air Wing
+- Volleyball Player
+- Healthcare Innovation
+- Open Source Learning
+- Biomedical Research
+
+---
+
+# 📚 Currently Learning
+
+- Java
+- Full Stack Development
+- MongoDB
+- React
+- Python
+- Healthcare AI
+- Embedded IoT Systems
+
+---
+
+# 🎯 Career Objective
+
+To build innovative software solutions that integrate Artificial Intelligence, IoT, and Biomedical Engineering to improve healthcare accessibility, medical diagnostics, and patient outcomes while continuously enhancing my software engineering expertise.
+
+---
+
+# 📫 Connect With Me
+
+📧 Email: **prasannas230306@gmail.com**
+
+💼 LinkedIn:
+https://linkedin.com/in/prasanna-s-64961228b
+
+💻 GitHub:
+https://github.com/prasannas-23
+
+---
+
+⭐ *"Engineering healthcare solutions through software, AI, and innovation."*
